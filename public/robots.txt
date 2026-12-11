@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doomsday.viraash.com/sitemap.xml
