@@ -97,6 +97,11 @@ export default function App() {
 
   return (
     <div className="page">
+      <header className="site-header">
+        <img src="/logo.jpg" alt="Viraash" className="site-logo" />
+        <span className="site-caption">madness of MCU</span>
+      </header>
+
       <header className="hero">
         <p className="hero-kicker">Marvel Cinematic Universe</p>
         <h1>
