@@ -113,6 +113,20 @@ export default function App() {
         </p>
       </header>
 
+      <section className="trailers">
+        <div className="trailers-grid">
+          <div className="trailer-card">
+            <iframe
+              src="https://www.youtube.com/embed/Wb8Tq_HD4E8"
+              title="Avengers: Doomsday - Official Trailer"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+            <h3>Avengers: Doomsday — Official Trailer</h3>
+          </div>
+        </div>
+      </section>
+
       <div className="view-toggle">
         <button className={view === "grid" ? "chip active" : "chip"} onClick={() => setView("grid")}>
           Grid
