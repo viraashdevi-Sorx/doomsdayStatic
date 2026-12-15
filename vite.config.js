@@ -4,4 +4,10 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  build: {
+    chunkSizeWarningLimit: 600,
+  },
+  define: {
+    __SITE_URL__: JSON.stringify('https://doomsday.viraash.com'),
+  },
 })

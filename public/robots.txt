@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /node_modules/
 
 Sitemap: https://doomsday.viraash.com/sitemap.xml

@@ -1,4 +1,4 @@
-import images from "./images.json";
+import images from "./images.json" with { type: "json" };
 
 export const characters = [
   {
@@ -730,21 +730,6 @@ export const characters = [
       { name: "Wolverine", relation: "Avenger ally" },
       { name: "Storm", relation: "Avenger ally" },
       { name: "Cyclops", relation: "Avenger ally" },
-    ],
-  },
-  {
-    name: "Sentry",
-    alterEgo: "Robert Reynolds",
-    actor: "TBA",
-    team: "Avengers / Dark Avengers",
-    description:
-      "The most powerful human being on Earth — with the power of a million exploding suns. Sentry's mental fragility and immense strength make him one of Marvel's most dangerous and tragic figures. His role in the MCU remains to be seen.",
-    relations: [
-      { name: "Iron Man", relation: "Avenger ally" },
-      { name: "Captain America", relation: "Avenger ally" },
-      { name: "Thor", relation: "Avenger ally" },
-      { name: "Hulk", relation: "Avenger ally" },
-      { name: "Doctor Doom", relation: "Nemesis" },
     ],
   },
 ];
