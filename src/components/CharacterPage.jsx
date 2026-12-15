@@ -2,6 +2,7 @@ import { useParams } from "react-router-dom";
 import { characters, imageFor } from "../data/characters";
 import Hero from "./Hero";
 import TrailerContainer from "./TrailerContainer";
+import Countdown from "./Countdown";
 import "./CharacterPage.css";
 
 export default function CharacterPage() {
@@ -23,7 +24,10 @@ export default function CharacterPage() {
   return (
     <div className="character-page">
       <Hero />
-      <TrailerContainer />
+      <div className="cp-hero-content">
+        <TrailerContainer />
+        <Countdown />
+      </div>
       <div className="cp-header">
         <div className="cp-hero">
           {img ? (

@@ -19,6 +19,21 @@
   margin-top: 16px;
 }
 
+.cp-hero-content {
+  max-width: 900px;
+  margin: 24px auto 32px;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .cp-hero-content {
+    grid-template-columns: 1fr;
+  }
+}
+
 .cp-header {
   max-width: 900px;
   margin: 0 auto;

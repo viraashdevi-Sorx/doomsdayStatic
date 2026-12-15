@@ -272,6 +272,21 @@
   text-align: right;
 }
 
+.hero-content {
+  max-width: 1100px;
+  margin: 24px auto 32px;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+  }
+}
+
 .view-toggle {
   display: flex;
   justify-content: center;

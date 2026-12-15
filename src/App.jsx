@@ -5,6 +5,7 @@ import GraphView from "./components/GraphView";
 import CharacterPage from "./components/CharacterPage";
 import TrailerContainer from "./components/TrailerContainer";
 import Hero from "./components/Hero";
+import Countdown from "./components/Countdown";
 import "./App.css";
 
 function slugify(name) {
@@ -56,7 +57,10 @@ function Home() {
   return (
     <>
       <Hero />
-      <TrailerContainer />
+      <div className="hero-content">
+        <TrailerContainer />
+        <Countdown />
+      </div>
       <div className="view-toggle">
         <button className={view === "grid" ? "chip active" : "chip"} onClick={() => setView("grid")}>
           Grid
