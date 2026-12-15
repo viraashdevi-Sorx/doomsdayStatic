@@ -1,11 +1,12 @@
+import { Link } from "react-router-dom";
 import "./Hero.css";
 
 export default function Hero() {
   return (
     <header className="hero">
-      <div className="hero-logo">
+      <Link to="/" className="hero-logo">
         <img src="/logo.jpg" alt="Viraash" />
-      </div>
+      </Link>
       <p className="hero-madness">MADNESS OF MCU</p>
       <p className="hero-kicker">MARVEL CINEMATIC UNIVERSE</p>
       <h1>
