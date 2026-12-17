@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Routes, Route, Link } from "react-router-dom";
 import { characters, imageFor } from "./data/characters";
 import GraphView from "./components/GraphView";
+import DrDoomVsAvengers from "./components/DrDoomVsAvengers";
 import CharacterPage from "./components/CharacterPage";
 import TrailerContainer from "./components/TrailerContainer";
 import Hero from "./components/Hero";
@@ -65,6 +66,9 @@ function Home() {
         <button className={view === "grid" ? "chip active" : "chip"} onClick={() => setView("grid")}>
           Grid
         </button>
+        <button className={view === "game" ? "chip active" : "chip"} onClick={() => setView("game")}>
+          Play Doom
+        </button>
         <button className={view === "graph" ? "chip active" : "chip"} onClick={() => setView("graph")}>
           Relationship Graph
         </button>
@@ -99,13 +103,14 @@ function Home() {
             {filtered.length === 0 && <p className="empty">No characters found.</p>}
           </main>
         </>
+      ) : view === "game" ? (
+        <DrDoomVsAvengers />
       ) : (
         <GraphView />
       )}
 
       <footer className="footer">
-        Unofficial fan site. Marvel and MCU characters are property of Marvel
-        Studios / Disney. Images via Wikipedia.
+        Unofficial fan site. And there is no affiliation with Marvel or Disney.
       </footer>
     </>
   );
