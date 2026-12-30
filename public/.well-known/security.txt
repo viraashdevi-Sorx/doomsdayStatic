@@ -1,0 +1,7 @@
+Contact: mailto:viraashdevi@gmail.com
+Expires: 2027-12-31T23:59:59.000Z
+Encryption: https://doomsday.viraash.com/pgp-key.txt
+Acknowledgments: https://doomsday.viraash.com/hall-of-fame
+Preferred-Languages: en
+Canonical: https://doomsday.viraash.com/.well-known/security.txt
+Policy: https://doomsday.viraash.com/security-policy

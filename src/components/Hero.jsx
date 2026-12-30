@@ -10,7 +10,7 @@ export default function Hero() {
       <p className="hero-madness">MADNESS OF MCU</p>
       <p className="hero-kicker">MARVEL CINEMATIC UNIVERSE</p>
       <h1>
-        Avengers: <span>Doomsday</span>
+        Avengers: <span>Secret Wars</span>
       </h1>
       <p className="hero-sub">
         Meet the heroes and villains assembling for the MCU's biggest event.

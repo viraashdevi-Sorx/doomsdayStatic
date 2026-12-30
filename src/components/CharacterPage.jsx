@@ -1,4 +1,5 @@
 import { useParams } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import { characters, imageFor } from "../data/characters";
 import Hero from "./Hero";
 import TrailerContainer from "./TrailerContainer";
@@ -20,9 +21,54 @@ export default function CharacterPage() {
 
   const img = imageFor(character.name);
   const byName = Object.fromEntries(characters.map((c) => [c.name, c]));
+  const pageUrl = `https://doomsday.viraash.com/character/${slug}`;
 
   return (
     <div className="character-page">
+      <Helmet>
+        <title>{character.name} — Avengers: Secret Wars Character Guide</title>
+        <meta name="description" content={`${character.description} Portrayed by ${character.actor}. Part of the Avengers: Secret Wars roster with relations to ${character.relations.map(r => r.name).slice(0, 3).join(", ")}.`} />
+        <link rel="canonical" href={pageUrl} />
+        <meta property="og:url" content={pageUrl} />
+        <meta property="og:title" content={`${character.name} — Avengers: Secret Wars Character Guide`} />
+        <meta property="og:description" content={`${character.description} Portrayed by ${character.actor}.`} />
+        {img && <meta property="og:image" content={img} />}
+        <meta name="twitter:url" content={pageUrl} />
+        <meta name="twitter:title" content={`${character.name} — Avengers: Secret Wars Character Guide`} />
+        <meta name="twitter:description" content={`${character.description} Portrayed by ${character.actor}.`} />
+        {img && <meta name="twitter:image" content={img} />}
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": character.name,
+            "alternateName": character.alterEgo,
+            "description": character.description,
+            "image": img,
+            "url": pageUrl
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://doomsday.viraash.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": character.name,
+                "item": pageUrl
+              }
+            ]
+          })}
+        </script>
+      </Helmet>
       <Hero />
       <div className="cp-hero-content">
         <TrailerContainer />

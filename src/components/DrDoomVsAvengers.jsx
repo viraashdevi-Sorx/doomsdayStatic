@@ -961,7 +961,7 @@ export default function DrDoomVsAvengers() {
       <div style={styles.app}>
         <header style={styles.header}>
           <div style={{ fontSize: '1.25rem', fontWeight: 800 }}>
-            <span style={{ color: '#22c55e' }}>DR. DOOM</span> vs. AVENGERS
+            <span style={{ color: '#22c55e' }}>DR. DOOM</span> vs. AVENGERS - SECRET WARS
           </div>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
             <button
@@ -1007,7 +1007,7 @@ export default function DrDoomVsAvengers() {
           >
             <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap' }}>
               <h2 style={{ fontSize: '1.15rem', margin: 0 }}>
-                You Control DR. DOOM — Pick 3 Avengers to Fight!
+                You Control DR. DOOM — Pick 3 Avengers to Fight in Secret Wars!
               </h2>
               <div style={{ color: '#f59e0b', fontWeight: 700 }}>
                 Opponents: {selectedIds.length} / 3

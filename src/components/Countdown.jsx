@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./Countdown.css";
 
-const RELEASE_DATE = new Date("2026-12-18T00:00:00Z");
+const RELEASE_DATE = new Date("2027-12-17T00:00:00Z");
 
 const TIME_ZONES = [
   { name: "UTC", offset: 0 },

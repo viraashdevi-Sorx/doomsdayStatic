@@ -3,5 +3,19 @@ Allow: /
 Disallow: /src/
 Disallow: /scripts/
 Disallow: /node_modules/
+Disallow: /api/
+Disallow: /admin/
+Disallow: /wp-login.php
+Disallow: /wp-admin/
+Disallow: /wp-content/
+Disallow: /.env
+Disallow: /config.php
+Disallow: /phpmyadmin
+Disallow: /xmlrpc.php
+Disallow: /env
+Disallow: /cgi-bin/
+Disallow: /wp-includes/
+
+Crawl-delay: 10
 
 Sitemap: https://doomsday.viraash.com/sitemap.xml
